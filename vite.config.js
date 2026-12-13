@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
-import compression from 'vite-plugin-compression';
+import { compression } from 'vite-plugin-compression2';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { transformSegments } from './scripts/transform-segments.js';
@@ -50,27 +50,20 @@ function roxySegments() {
   };
 }
 
-const buildCompressors = [
-  compression({
-    algorithm: 'gzip',
-    ext: '.gz',
-    deleteOriginFile: false,
-  }),
-  compression({
-    algorithm: 'brotliCompress',
-    ext: '.br',
-    deleteOriginFile: false,
-  }),
-];
-
 export default defineConfig(({ mode }) => {
   const isProd = mode === 'production';
 
   return {
     base: isProd ? './' : '/',
-    plugins: [roxySegments(), ...(isProd ? buildCompressors : [])],
+    plugins: [
+      roxySegments(),
+      isProd && compression({
+        algorithms: ['gzip', 'brotliCompress'],
+        include: /\.(js|mjs|json|css|html)$/i,
+        threshold: 1025,
+      }),
+    ],
     build: {
-      minify: 'esbuild',
       target: 'esnext',
       sourcemap: !isProd,
     },
