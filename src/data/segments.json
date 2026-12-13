@@ -5755,5 +5755,110 @@
       }
     ],
     "released": "2026-08-15T20:27:28Z"
+  },
+  {
+    "name": "KARAOKE after a very long time again....",
+    "videoId": "KbuaUd91cOs",
+    "songs": [
+      {
+        "name": "Sixteen Tons - Tennessee Ernie Ford",
+        "range": [
+          660,
+          812
+        ]
+      },
+      {
+        "name": "Honesty - Billy Joel",
+        "range": [
+          900,
+          1126
+        ]
+      },
+      {
+        "name": "Human Nature - Michael Jackson",
+        "range": [
+          1215,
+          1461
+        ]
+      },
+      {
+        "name": "The Sweetest Taboo - Sade",
+        "range": [
+          1529,
+          1772
+        ]
+      },
+      {
+        "name": "Honey - Chihiro (Cardcaptor Sakura)",
+        "range": [
+          1973,
+          2228
+        ]
+      },
+      {
+        "name": "Off the Wall - Michael Jackson",
+        "range": [
+          2291,
+          2556
+        ]
+      },
+      {
+        "name": "Georgy Porgy - Toto",
+        "range": [
+          2799,
+          3048
+        ]
+      },
+      {
+        "name": "Oops!... I Did It Again - Britney Spears",
+        "range": [
+          3147,
+          3345
+        ]
+      },
+      {
+        "name": "When I Get Low I Get High - Ella Fitzgerald",
+        "range": [
+          3435,
+          3580
+        ]
+      },
+      {
+        "name": "Plastic Love - Mariya Takeuchi",
+        "range": [
+          3742,
+          4032
+        ]
+      },
+      {
+        "name": "Cry Me a River - Julie London",
+        "range": [
+          4099,
+          4253
+        ]
+      },
+      {
+        "name": "Kiss Me - Sixpence None the Richer",
+        "range": [
+          4345,
+          4552
+        ]
+      },
+      {
+        "name": "Moon River - Audrey Hepburn",
+        "range": [
+          4813,
+          5029
+        ]
+      },
+      {
+        "name": "I'm Still Standing - Elton John",
+        "range": [
+          5331,
+          5514
+        ]
+      }
+    ],
+    "released": "2026-12-13T20:55:40Z"
   }
 ]
