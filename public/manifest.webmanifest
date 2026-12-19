@@ -1,0 +1,13 @@
+{
+  "name": "Rourin Radio",
+  "short_name": "Rourin Radio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#7659B9",
+  "background_color": "#0A0B0D",
+  "icons": [
+    { "src": "./192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
