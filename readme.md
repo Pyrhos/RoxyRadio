@@ -1,39 +1,40 @@
 # Rourin Radio
 
-A web player for YouTube karaoke recordings, with songs played continuously and conversation skipped by default.
+A web player for YouTube karaoke VODs that chains songs together and skips yapping by default.
 
-[Come take a listen!](https://rourin.am/)
+[Listen at rourin.am](https://rourin.am/)
+
+On Android, you can install it as an app in supported browsers. If you use Member Mode, sign in to YouTube in that same browser.
 
 ## Listening
 
-- **Playback:** **Yap Off** plays marked songs; **Yap On** plays full streams, including conversation. Loop a track or stream, or shuffle streams.
-- **Find songs:** Search accepts approximate matches. The **🎵** button appears when other versions of the current song are available; click it to search them. Click the status bar for the current stream’s song list; select any song to play it.
-- **Queue:** Add songs from search, the song list, or current playback. Queued songs take priority until the queue is empty. Use **Queue** to manage entries or play one immediately. **Loop Stream** becomes **Loop Queue** to repeat queued songs; **Previous Song** steps backward through the loop. Shuffle picks queued songs randomly, avoiding immediate repeats when possible.
-- **Remembered state:** Yap, Loop, Shuffle, Member Mode, and the last stream and timestamp persist across visits. **Previous Stream** retraces shuffled playback history while the tab remains open.
+- **Playback:** **Yap Off** skips straight to marked songs. **Yap On** plays the full VOD, banter included. You can also loop a song or stream, or shuffle streams.
+- **Finding songs:** Search is fuzzy. When other covers or takes of the current song exist, a **🎵** button shows up to search them. Click the status bar to open the current stream's tracklist and jump to any song.
+- **Queue:** Add tracks from search, the tracklist, or whatever is playing. The queue takes priority until it empties. Open **Queue** to reorder/remove entries or play one right away. While queued, **Loop Stream** turns into **Loop Queue**, and **Previous Song** steps back through it. Shuffle picks from the queue at random, avoiding back-to-back repeats when it can.
+- **Saved state:** Yap, Loop, Shuffle, Member Mode, and your last stream and timestamp stick across visits. **Previous Stream** walks back through your shuffle history for as long as the tab stays open.
 
 ## More options
 
-- **Copy Stream URL:** Share the current stream and timestamp (`?v=…&t=…`); opening the link starts there.
-- **Member Mode:** Show members-only streams, hidden by default. Playback requires an active YouTube membership and third-party cookies.
-- **Import:** **Replace** or **Extend** automatically accepts playlist JSON, raw YouTube links or an exported queue from the clipboard. Queue imports skip songs missing from your playlist. **Export queue** copies the current queue as Base64; **Reset playlist** restores the defaults.
-- **Restore running messages:** Bring back dismissed, rotating community announcements below the player.
+- **Copy Stream URL:** Grabs a link with the current stream and timestamp (`?v=…&t=…`) so it opens right where you left off.
+- **Member Mode:** Unlocks members-only streams (hidden by default). Playing them still requires an active YouTube membership and third-party cookies.
+- **Import:** **Replace** and **Extend** read playlist JSON, raw YouTube URLs, or an exported queue straight from your clipboard. Queue imports skip anything not in your playlist. **Export queue** copies the queue as Base64; **Reset playlist** puts the defaults back.
+- **Restore running messages:** Brings back dismissed ticker announcements under the player.
 
 ## Keyboard shortcuts
 
 | Key | Action |
 |-----|--------|
 | **Shift+S** or **double-tap Shift** | Toggle search |
-| **Shift+A** | Toggle song list |
+| **Shift+A** | Toggle tracklist |
 | **Shift+C** | Copy stream URL and timestamp |
 | **Shift+M** | Toggle Member Mode |
 | **Shift+I** | Toggle import menu |
 | **Shift+Q** | Toggle queue |
-| **Shift+E** | Queue the highlighted search/list song, or current song |
-| **Escape** | Close the topmost panel |
-| **↑ / ↓** | Navigate search results or song list |
-| **Enter** | Play the highlighted song |
-| **Shift+click Previous Stream** | Go to the previous stream in playlist order, bypassing history |
+| **Shift+E** | Queue the selected search/list track, or the current one |
+| **Escape** | Close the top panel |
+| **↑ / ↓** | Move through search results or the tracklist |
+| **Shift+click Previous Stream** | Jump to the previous stream in playlist order, skipping history |
 
 ## Disclaimer
 
-This is an unofficial fan project. It is not affiliated with, endorsed by, or sponsored by Chroma Shift, Roca Rourin, rights holders, or any associated companies. All trademarks and copyrighted material remain the property of their respective owners.
+Unofficial fan project. Not affiliated with, endorsed by, or sponsored by Chroma Shift, Roca Rourin, rights holders, or any associated companies. Trademarks and copyrighted material belong to their respective owners.
