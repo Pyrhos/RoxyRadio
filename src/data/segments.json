@@ -5860,5 +5860,264 @@
       }
     ],
     "released": "2026-12-13T20:55:40Z"
+  },
+  {
+    "name": "Karaoke! Making the yuletide happy",
+    "videoId": "fPToJWMnnSs",
+    "songs": [
+      {
+        "name": "Rockin' Around the Christmas Tree - Brenda Lee",
+        "range": [
+          798,
+          922
+        ]
+      },
+      {
+        "name": "Last Christmas - Wham!",
+        "range": [
+          1009,
+          1277
+        ]
+      },
+      {
+        "name": "Jingle Bells",
+        "range": [
+          1332,
+          1433
+        ]
+      },
+      {
+        "name": "PADORU (Short)",
+        "range": [
+          1452,
+          1463
+        ]
+      },
+      {
+        "name": "Deck the Halls",
+        "range": [
+          1496,
+          1656
+        ]
+      },
+      {
+        "name": "Joy to the World",
+        "range": [
+          1719,
+          1827
+        ]
+      },
+      {
+        "name": "Up on the House Top",
+        "range": [
+          1908,
+          2077
+        ]
+      },
+      {
+        "name": "Sleigh Ride - The Ronettes",
+        "range": [
+          2141,
+          2317
+        ]
+      },
+      {
+        "name": "Santa Baby - Eartha Kitt (raid acapella)",
+        "range": [
+          2376,
+          2402
+        ]
+      },
+      {
+        "name": "Santa Baby - Eartha Kitt",
+        "range": [
+          2407,
+          2617
+        ]
+      },
+      {
+        "name": "Parade of the Wooden Soldiers",
+        "range": [
+          2685,
+          2836
+        ]
+      },
+      {
+        "name": "Winter Wonderland",
+        "range": [
+          2886,
+          3077
+        ]
+      },
+      {
+        "name": "Here Comes Santa Claus - Gene Autry",
+        "range": [
+          3171,
+          3286
+        ]
+      },
+      {
+        "name": "Rudolph the Red-Nosed Reindeer - Gene Autry",
+        "range": [
+          3380,
+          3564
+        ]
+      },
+      {
+        "name": "O Holy Night - Mariah Carey",
+        "range": [
+          3598,
+          3818
+        ]
+      },
+      {
+        "name": "Silent Night",
+        "range": [
+          3832,
+          4089
+        ]
+      },
+      {
+        "name": "Stille Nacht (acapella)",
+        "range": [
+          4131,
+          4177
+        ]
+      },
+      {
+        "name": "The Twelve Days of Christmas",
+        "range": [
+          4197,
+          4447
+        ]
+      },
+      {
+        "name": "Hark! The Herald Angels Sing",
+        "range": [
+          4494,
+          4629
+        ]
+      },
+      {
+        "name": "You're a Mean One, Mr. Grinch - Thurl Ravenscroft",
+        "range": [
+          4687,
+          4864
+        ]
+      },
+      {
+        "name": "Have Yourself a Merry Little Christmas - Judy Garland",
+        "range": [
+          4894,
+          5171
+        ]
+      },
+      {
+        "name": "All I Want for Christmas Is You - Mariah Carey",
+        "range": [
+          5276,
+          5515
+        ]
+      },
+      {
+        "name": "Holy Night - Rie Kugimiya & Eri Kitamura (Toradora!)",
+        "range": [
+          5568,
+          5744
+        ]
+      },
+      {
+        "name": "Please Come Home for Christmas - Eagles",
+        "range": [
+          5867,
+          6043
+        ]
+      },
+      {
+        "name": "Happy Xmas (War Is Over) - John Lennon",
+        "range": [
+          6088,
+          6298
+        ]
+      },
+      {
+        "name": "Jingle Bell Rock - Bobby Helms",
+        "range": [
+          6330,
+          6456
+        ]
+      },
+      {
+        "name": "Here Comes Santa Claus (Disney Sing-Along)",
+        "range": [
+          6480,
+          6592
+        ]
+      },
+      {
+        "name": "Yorokobi no Carol - Junko Iwao (Cardcaptor Sakura)",
+        "range": [
+          6633,
+          6836
+        ]
+      },
+      {
+        "name": "Feliz Navidad - José Feliciano",
+        "range": [
+          6915,
+          7154
+        ]
+      },
+      {
+        "name": "It's Beginning to Look a Lot Like Christmas - Perry Como",
+        "range": [
+          7182,
+          7366
+        ]
+      },
+      {
+        "name": "O Dennenboom (O Tannenbaum)",
+        "range": [
+          7397,
+          7543
+        ]
+      },
+      {
+        "name": "Merry Xmas Everybody - Slade",
+        "range": [
+          7586,
+          7810
+        ]
+      },
+      {
+        "name": "Baby It's Cold Outside - Dean Martin",
+        "range": [
+          7870,
+          8039
+        ]
+      },
+      {
+        "name": "We Wish You a Merry Christmas",
+        "range": [
+          8079,
+          8169
+        ]
+      },
+      {
+        "name": "Hip Hop Noel (Disney Sing-Along)",
+        "range": [
+          8203,
+          8397
+        ]
+      },
+      {
+        "name": "Have Yourself a Merry Little Christmas - Judy Garland (reprise)",
+        "range": [
+          8605,
+          8743
+        ]
+      }
+    ],
+    "released": "2026-12-20T20:55:00Z"
   }
 ]
